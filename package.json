@@ -1,0 +1,17 @@
+{
+  "name": "tienda-stock",
+  "version": "1.0.0",
+  "description": "API para administrar clientes, ordenes y despachos de una tienda",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "check": "node --check app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "pg": "^8.21.0",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.8"
+  }
+}
